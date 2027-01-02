@@ -1,0 +1,9 @@
+{
+  "version": "1.2.6",
+  "min_shell_version": "1.0.0",
+  "published_at": "2027-01-02T09:38:54.970Z",
+  "notes": "Bản vá giao diện v1.2.6: Căn chỉnh chuẩn khung chọn ngày (Từ ngày / Đến ngày), sáng rõ icon lịch trên nền tối & chống tràn viền 100% trên mọi màn hình",
+  "patch_url": "./safeflow-ota-1.2.6.sfo",
+  "size_bytes": 518702,
+  "sha256": "f2b64f8d1c5e7fbf7685365c5b7b06301a1ebd5cde99cb124a364e453b307db6"
+}
